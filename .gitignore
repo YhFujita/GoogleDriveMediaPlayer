@@ -1,0 +1,18 @@
+# 依存関係・ビルド出力
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# 環境変数（ローカル専用）
+.env
+.env.local
+.env.*.local
+
+# エディタ・OS生成ファイル
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.log
